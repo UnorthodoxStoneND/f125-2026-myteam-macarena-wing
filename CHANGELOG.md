@@ -1,9 +1,9 @@
-# 1.1.0-test.1
+# 1.1.0
 
 - Apply the Macarena angle to generated 2026 My Team car archives from More Engine Suppliers 1.0.0.
+- Support custom suppliers added through More Engine Suppliers.
 - Add a launcher build helper and optional load order after More Engine Suppliers.
 - Keep the managed render binding and live 0–500 ms visual travel setting.
-- In-game integration test pending.
 
 # 1.0.0
 
