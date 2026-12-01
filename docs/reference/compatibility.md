@@ -16,3 +16,11 @@ The user confirmed live launcher-slider changes in 0.2.x. On Steam build 2656630
 Automated checks exercise startup settings, native watcher changes and atomic saved-profile updates through the actual frame callback into render output. Coverage includes 0/50/150/500 ms, fresh/reset 250 ms default, mid-travel edits, paused frame delta, Unicode paths, invalid saves and recovery, pinned profiles, separate cars, render gaps, named SITE/ON_LOAD registration, mock-core dispatch and memory/register preservation.
 
 The game logs confirm the launcher accepted the managed build's live frame callback. Live changes across the full slider range, replay behavior and Linux/Wine support have not been separately tested in-game for the managed release. Isolated launcher builds and compiled DLL fixtures are offline checks.
+
+## More Engine Suppliers
+
+Version 1.1.0 supports More Engine Suppliers 1.0.0, including custom suppliers, in 2026 My Team profiles. The user reported a successful external in-game test with a custom BYD supplier on 1 December 2026. The tester's exact launcher version, sound selection and individual checks were not supplied.
+
+Offline checks on Swofty 1.10.91 and Steam build 26566308 covered BMW, Toyota and Renault car copies. Across 62,094 resources, only the wing angle and required VTF statistics changed. Engine database output matched the control build. The 2025 archives were identical, and builds with the supplier add-on or an individual engine disabled passed.
+
+The installed supplier helper generates a private settings snapshot because Swofty runs build helpers concurrently. Its normal build owns the engine database and actual car archives. This add-on returns wing fragment edits after those operations. More Engine Suppliers versions other than 1.0.0 require a compatibility review.

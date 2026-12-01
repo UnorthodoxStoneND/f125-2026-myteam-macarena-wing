@@ -4,6 +4,8 @@ The repository's MIT licence applies to original mod code by UnorthodoxStoneNDmo
 
 | Component | Use | Licence and notice |
 | --- | --- | --- |
+| klauspost/compress v1.18.2 | Zstandard decoder in the launcher build helper | BSD-3-Clause and component notices, `licenses/Klauspost-compress.txt` |
+| Go runtime | Launcher build helper | BSD-3-Clause, `licenses/Go-BSD.txt` |
 | Swofty native SDK | `native/sdk/swofty_api.h` | MIT, copyright 2026 Jacob Nardella (Swofty); `native/SDK-LICENSE.txt` |
 | Swofty JSON reader | `native/vendor/swofty-json.hpp`, compiled into the live-setting bridge | PolyForm Noncommercial 1.0.0; Required Notice: Copyright Swofty Pty Ltd (ACN 665 787 244); `licenses/Swofty-PolyForm-Noncommercial.txt` |
 

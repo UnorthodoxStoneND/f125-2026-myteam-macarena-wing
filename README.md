@@ -1,6 +1,6 @@
 # My Team Macarena Wing [Swofty Add-On]
 
-Red Bull-style reverse 160-degree rear-wing animation for 2026 My Team cars in F1 25. Version **1.0.0**, by **UnorthodoxStoneNDmodding**.
+Red Bull-style reverse 160-degree rear-wing animation for 2026 My Team cars in F1 25. Version **1.1.0**, by **UnorthodoxStoneNDmodding**.
 
 ## Features
 
@@ -9,6 +9,8 @@ Red Bull-style reverse 160-degree rear-wing animation for 2026 My Team cars in F
 - Applies to the five 2026 My Team engine variants while retaining existing car performance and liveries.
 
 Uses Swofty Launcher’s managed rear-wing render binding.
+
+Supports More Engine Suppliers **1.0.0**, including custom suppliers, when both add-ons are enabled in the same profile.
 
 ## Install
 
