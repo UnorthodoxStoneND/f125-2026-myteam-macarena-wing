@@ -1,5 +1,7 @@
 # Development
 
+For the optional More Engine Suppliers integration, run `python helper/build.py` before packaging. See the helper README for the private supplier snapshot and its supported version.
+
 This repository follows the F1 Live Telemetry layout, with native-only build steps for this mod.
 
 | Path | Purpose |

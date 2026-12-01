@@ -1,3 +1,10 @@
+# 1.1.0-test.1
+
+- Apply the Macarena angle to generated 2026 My Team car archives from More Engine Suppliers 1.0.0.
+- Add a launcher build helper and optional load order after More Engine Suppliers.
+- Keep the managed render binding and live 0–500 ms visual travel setting.
+- In-game integration test pending.
+
 # 1.0.0
 
 - Use Swofty's `site_Car_RearWingRenderFraction` managed site binding, available in the tested Swofty 1.10.30 installation.

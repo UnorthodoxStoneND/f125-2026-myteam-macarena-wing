@@ -25,7 +25,12 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.14'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          cache: false
       - run: python native/build.py --build-only
+      - run: python helper/build.py
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: addon-test-build
@@ -36,6 +41,7 @@ jobs:
             bin/
             .verify/native/*.exe
             .verify/native/*.dll
+            .verify/helper-validation.json
 
   checks:
     name: Native tests and package checks

@@ -11,12 +11,18 @@ manifest=json.loads((ROOT/'swofty.json').read_text(encoding='utf-8'))
 assert manifest['id']=='unorthodoxstonendmodding.myteam-macarena-wing'
 assert manifest['icon']=='icon.png'
 plugin=ROOT/'bin/myteam-wing-animation.dll'
+helper=ROOT/'bin/mes-wing-helper.exe'
+helper_report=json.loads((ROOT/'.verify/helper-validation.json').read_text(encoding='utf-8'))
+assert helper_report['status']=='pass' and helper_report['helper_sha256']==sha256(helper.read_bytes()).hexdigest()
 report=json.loads((ROOT/'.verify/native/validation-native.json').read_text(encoding='utf-8'))
 assert report['status']=='pass' and report['release_sha256']==sha256(plugin.read_bytes()).hexdigest(),'Build/test this DLL before packaging.'
 contents={
  'swofty.json':(ROOT/'swofty.json','addon manifest and settings'),
  'icon.png':(ROOT/'icon.png','manifest icon'),
  'native/myteam-wing-animation.dll':(plugin,'manifest operations.native'),
+ 'bin/mes-wing-helper.exe':(helper,'manifest launcher.program.windows, optional supplier build support'),
+ 'licenses/Klauspost-compress.txt':(ROOT/'licenses/Klauspost-compress.txt','Zstandard decoder licence'),
+ 'licenses/Go-BSD.txt':(ROOT/'licenses/Go-BSD.txt','Go runtime licence'),
  'registry/handling@1.1.json':(ROOT/'registry/handling@1.1.json','vehicle.handling registry records'),
  'README.md':(ROOT/'docs/RELEASE_README.md','installation, compatibility and third-party credits'),
  'CHANGELOG.md':(ROOT/'CHANGELOG.md','release history'),

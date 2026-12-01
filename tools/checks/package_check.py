@@ -11,7 +11,9 @@ with zipfile.ZipFile(archive) as z:
     assert z.testzip() is None
     assert set(z.namelist())==set(expected)
     assert json.loads(z.read('swofty.json'))==manifest
-    assert all(not n.endswith(('.cpp','.hpp','.h','.obj','.pdb','.py','.exe','.svg')) for n in z.namelist())
+    assert all(not n.endswith(('.cpp','.hpp','.h','.obj','.pdb','.py','.svg')) for n in z.namelist())
+    assert [n for n in z.namelist() if n.endswith('.exe')]==['bin/mes-wing-helper.exe']
+    assert z.read(manifest['launcher']['program']['windows'])==(ROOT/'bin/mes-wing-helper.exe').read_bytes()
     assert z.read('native/myteam-wing-animation.dll')==(ROOT/'bin/myteam-wing-animation.dll').read_bytes()
     dll=z.read('native/myteam-wing-animation.dll')
     assert b'site_Car_RearWingRenderFraction' in dll

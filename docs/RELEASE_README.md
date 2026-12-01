@@ -1,10 +1,12 @@
 # My Team Macarena Wing - Red Bull Style
 
-Version 1.0.0 — by UnorthodoxStoneNDmodding
+Version 1.1.0-test.1 — by UnorthodoxStoneNDmodding
 
 Adds a Red Bull-style Macarena rear-wing animation to 2026 My Team cars, with reverse 160-degree rotation and adjustable visual travel time from 0 to 500 ms. Animation speed can be changed during play without affecting car performance or liveries.
 
 Uses Swofty Launcher’s managed rear-wing render binding.
+
+Adds optional support for More Engine Suppliers 1.0.0, including its generated 2026 My Team car archives. Enable both add-ons in the same profile. This is a test build awaiting in-game confirmation.
 
 ## Compatibility
 
@@ -23,6 +25,8 @@ Only visual rear-flap travel is adjusted. Simulation opening speed, aerodynamic 
 ## Credits and licenses
 
 - Mod author: UnorthodoxStoneNDmodding.
+- MildtDesign created More Engine Suppliers. Its files are read from your installation during a build.
+- Klaus Post and the Go Authors provide the Zstandard decoder and Go runtime used by the launcher helper. Their licence notices are included.
 - Swofty Pty Ltd: SDK integration and the JSON reader used by live slider synchronization. Required Notice: Copyright Swofty Pty Ltd (ACN 665 787 244). The included JSON reader is covered by licenses/Swofty-PolyForm-Noncommercial.txt. See https://github.com/Swofty-Developments/SwoftyLauncher.
 - The included wing icon is original artwork made for this mod.
 
